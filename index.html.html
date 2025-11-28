@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OUS PARFUM – Pack 3 Parfums 99 DH | Livraison Gratuite</title>
+    <meta name="description" content="Pack 3 parfums (Jean Paul Gaultier – Le Male Le Parfum, Emporio Armani – Stronger With You Intensely, Bleu de Chanel Eau de Parfum) à 99 DH avec Livraison Gratuite partout au Maroc.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        :root {
+            --primary: #c9a036;
+            --dark: #0b0b0b;
+            --light: #ffffff;
+            --gray: #aaaaaa;
+            --card-bg: #121212;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: var(--dark);
+            color: var(--light);
+            font-family: "Poppins", sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 16px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0,0,0,0.9);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--primary);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+        
+        .logo {
+            font-size: 26px;
+            color: var(--primary);
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        
+        .nav-links {
+            display: flex;
+            align-items: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: 0.3s;
+            font-size: 16px;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        .menu-toggle {
+            display: none;
+            font-size: 24px;
+            color: var(--light);
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, rgba(0,0,0,0.8), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1590736969953-204a0d45b11f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            color: var(--primary);
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 30px;
+            max-width: 700px;
+            opacity: 0.9;
+        }
+        
+        .btn {
+            padding: 14px 30px;
+            background: var(--primary);
+            color: black;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 0 15px rgba(201, 160, 54, 0.7);
+            transition: 0.3s;
+            display: inline-block;
+            font-size: 18px;
+        }
+        
+        .btn:hover {
+            box-shadow: 0 0 25px var(--primary);
+            transform: scale(1.05);
+        }
+        
+        /* Section Titles */
+        .section-title {
+            font-size: 36px;
+            text-align: center;
+            color: var(--primary);
+            margin: 80px 0 40px;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: var(--primary);
+            margin: 15px auto;
+        }
+        
+        /* Products Section */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            padding: 0 40px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 14px;
+            border: 1px solid rgba(201, 160, 54, 0.3);
+            text-align: center;
+            transition: 0.4s;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+        
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 10px 25px rgba(201, 160, 54, 0.3);
+        }
+        
+        .card-img {
+            width: 100%;
+            height: 280px;
+            object-fit: contain;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            background: #1a1a1a;
+        }
+        
+        .card h3 {
+            margin: 0 0 15px;
+            font-size: 20px;
+            color: #fff;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .card p {
+            font-size: 14px;
+            color: var(--gray);
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+        
+        /* Pack Section */
+        .pack {
+            padding: 80px 30px;
+            background: linear-gradient(to right, #000, #141414, #000);
+            text-align: center;
+            border-top: 1px solid rgba(201, 160, 54, 0.3);
+            border-bottom: 1px solid rgba(201, 160, 54, 0.3);
+        }
+        
+        .pack h1 {
+            font-size: 40px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .pack p {
+            color: #ccc;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        
+        .pack-list {
+            list-style: none;
+            color: #ddd;
+            font-size: 18px;
+            padding: 0;
+            margin: 30px 0;
+            display: inline-block;
+            text-align: left;
+        }
+        
+        .pack-list li {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .pack-list li::before {
+            content: '•';
+            color: var(--primary);
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Benefits Section */
+        .benefits {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 40px 0;
+            padding: 0 20px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            max-width: 300px;
+            padding: 20px;
+            background: var(--card-bg);
+            border-radius: 10px;
+            border: 1px solid rgba(201, 160, 54, 0.2);
+        }
+        
+        .benefit-icon {
+            font-size: 30px;
+            color: var(--primary);
+            min-width: 50px;
+        }
+        
+        .benefit-text {
+            text-align: left;
+        }
+        
+        .benefit-text h4 {
+            margin: 0 0 5px;
+            color: #fff;
+            font-size: 18px;
+        }
+        
+        .benefit-text p {
+            margin: 0;
+            color: #aaa;
+            font-size: 14px;
+        }
+        
+        /* Form Section */
+        .form-container {
+            width: 90%;
+            max-width: 500px;
+            margin: 40px auto;
+            background: var(--card-bg);
+            padding: 30px;
+            border: 1px solid rgba(201, 160, 54, 0.3);
+            border-radius: 14px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-container input {
+            width: 100%;
+            padding: 14px;
+            background: #1a1a1a;
+            color: white;
+            border-radius: 8px;
+            border: 1px solid #333;
+            font-size: 16px;
+            transition: border 0.3s;
+        }
+        
+        .form-container input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        
+        .form-container button {
+            width: 100%;
+            padding: 14px;
+            background: var(--primary);
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        
+        .form-container button:hover {
+            background: #d4b44c;
+            box-shadow: 0 0 15px rgba(201, 160, 54, 0.5);
+        }
+        
+        /* WhatsApp Float */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            width: 60px;
+            height: 60px;
+            background: #25d366;
+            border-radius: 50%;
+            font-size: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 0 15px #25d366;
+            z-index: 999;
+            transition: 0.3s;
+        }
+        
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(201, 160, 54, 0.3);
+            margin-top: 60px;
+            color: #ccc;
+            background: #0f0f0f;
+        }
+        
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        
+        footer a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+            
+            .hero p {
+                font-size: 20px;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            nav {
+                padding: 12px 20px;
+            }
+            
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(0,0,0,0.95);
+                flex-direction: column;
+                padding: 20px 0;
+                border-top: 1px solid var(--primary);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            nav a {
+                margin: 10px 0;
+                padding: 10px 20px;
+                width: 100%;
+                text-align: center;
+            }
+            
+            .menu-toggle {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 34px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+                margin-top: 60px;
+            }
+            
+            .products {
+                grid-template-columns: 1fr;
+                padding: 0 20px 40px;
+                gap: 30px;
+            }
+            
+            .pack {
+                padding: 60px 20px;
+            }
+            
+            .pack h1 {
+                font-size: 32px;
+            }
+            
+            .benefits {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .benefit-item {
+                max-width: 100%;
+                width: 100%;
+            }
+            
+            .form-container {
+                width: 95%;
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+            
+            .hero p {
+                font-size: 16px;
+            }
+            
+            .btn {
+                padding: 12px 25px;
+                font-size: 16px;
+            }
+            
+            .section-title {
+                font-size: 24px;
+            }
+            
+            .card-img {
+                height: 220px;
+            }
+            
+            .pack h1 {
+                font-size: 26px;
+            }
+            
+            .pack-list {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">OUS_PARFUM</div>
+    <div class="nav-links" id="navLinks">
+        <a href="#produits">Parfums</a>
+        <a href="#pack">Offre</a>
+        <a href="#avantages">Avantages</a>
+        <a href="#commander">Commander</a>
+        <a href="https://www.instagram.com/ous_parfum" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <div class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>PACK 3 PARFUMS – 99 DH</h1>
+    <p>Découvrez notre sélection exclusive de parfums de luxe à un prix incroyable</p>
+    <p>Livraison gratuite partout au Maroc 🇲🇦</p>
+    <a class="btn" href="https://wa.me/message/2HBODVU3KYSFP1" target="_blank">Commander maintenant</a>
+</section>
+
+<h2 class="section-title" id="produits">Contenu du Pack</h2>
+<div class="products">
+
+    <!-- Jean Paul Gaultier – Le Male Le Parfum -->
+    <div class="card">
+        <img src="https://www.maison-de-parfum.com/29875-large_default/le-male-le-parfum.jpg" alt="Jean Paul Gaultier – Le Male Le Parfum" class="card-img">
+        <h3>Jean Paul Gaultier – Le Male Le Parfum</h3>
+        <p>Un parfum masculin audacieux avec des notes de vanille, de lavande et de cardamome. Une fragrance intense et séduisante qui dure toute la journée.</p>
+        <p><strong>Volume:</strong> 100ml</p>
+    </div>
+
+    <!-- Emporio Armani – Stronger With You Intensely -->
+    <div class="card">
+        <img src="https://www.maison-de-parfum.com/24613-large_default/stronger-with-you-intensely.jpg" alt="Emporio Armani – Stronger With You Intensely" class="card-img">
+        <h3>Emporio Armani – Stronger With You Intensely</h3>
+        <p>Une fragrance épicée et boisée avec des notes de vanille, de rhum et de cannelle. Parfaite pour les occasions spéciales et les soirées.</p>
+        <p><strong>Volume:</strong> 100ml</p>
+    </div>
+
+    <!-- Bleu de Chanel Eau de Parfum -->
+    <div class="card">
+        <img src="https://www.maison-de-parfum.com/28795-large_default/bleu-de-chanel-eau-de-parfum.jpg" alt="Bleu de Chanel Eau de Parfum" class="card-img">
+        <h3>Bleu de Chanel – Eau de Parfum</h3>
+        <p>Une fragrance sophistiquée avec des notes d'agrumes, de gingembre et de bois de cèdre. Élégant et intemporel, adapté à toutes les occasions.</p>
+        <p><strong>Volume:</strong> 100ml</p>
+    </div>
+
+</div>
+
+<section class="pack" id="pack">
+    <h1>🔥 Les 3 parfums pour 99 DH – Livraison Gratuite 🇲🇦</h1>
+    <p>Un pack complet contenant trois parfums de luxe :</p>
+    <ul class="pack-list">
+        <li>Jean Paul Gaultier – Le Male Le Parfum</li>
+        <li>Emporio Armani – Stronger With You Intensely</li>
+        <li>Bleu de Chanel – Eau de Parfum</li>
+    </ul>
+    <p>Ne manquez pas cette offre exceptionnelle !</p>
+</section>
+
+<h2 class="section-title" id="avantages">Pourquoi choisir OUS PARFUM ?</h2>
+<div class="benefits">
+    <div class="benefit-item">
+        <div class="benefit-icon">
+            <i class="fas fa-shipping-fast"></i>
+        </div>
+        <div class="benefit-text">
+            <h4>Livraison Gratuite</h4>
+            <p>Livraison offerte partout au Maroc, sans minimum d'achat</p>
+        </div>
+    </div>
+    <div class="benefit-item">
+        <div class="benefit-icon">
+            <i class="fas fa-lock"></i>
+        </div>
+        <div class="benefit-text">
+            <h4>Paiement Sécurisé</h4>
+            <p>Paiement à la livraison pour plus de sécurité et de confiance</p>
+        </div>
+    </div>
+    <div class="benefit-item">
+        <div class="benefit-icon">
+            <i class="fas fa-headset"></i>
+        </div>
+        <div class="benefit-text">
+            <h4>Service Client</h4>
+            <p>Assistance disponible 7j/7 via WhatsApp pour répondre à vos questions</p>
+        </div>
+    </div>
+    <div class="benefit-item">
+        <div class="benefit-icon">
+            <i class="fas fa-award"></i>
+        </div>
+        <div class="benefit-text">
+            <h4>Qualité Garantie</h4>
+            <p>Parfums de qualité premium à prix imbattable, satisfaction garantie</p>
+        </div>
+    </div>
+</div>
+
+<h2 class="section-title" id="commander">Commander le Pack</h2>
+<div class="form-container">
+    <div class="form-group">
+        <input id="nom" type="text" placeholder="Votre nom complet" required />
+    </div>
+    <div class="form-group">
+        <input id="ville" type="text" placeholder="Votre ville" required />
+    </div>
+    <div class="form-group">
+        <input id="telephone" type="tel" placeholder="Votre numéro de téléphone" required />
+    </div>
+    <button onclick="sendWhatsApp()">Envoyer la commande sur WhatsApp</button>
+</div>
+
+<a class="whatsapp-float" href="https://wa.me/message/2HBODVU3KYSFP1" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<footer>
+    <p>&copy; 2025 OUS PARFUM – Made with ❤️ in Morocco 🇲🇦</p>
+    <p>Instagram : <a href="https://www.instagram.com/ous_parfum" target="_blank">@ous_parfum</a></p>
+    <p>Contactez-nous sur WhatsApp : <a href="https://wa.me/message/2HBODVU3KYSFP1" target="_blank">+212 XXX-XXXXXX</a></p>
+</footer>
+
+<script>
+    // Menu toggle for mobile
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+    
+    // Close menu when clicking on a link
+    const navItems = document.querySelectorAll('.nav-links a');
+    navItems.forEach(item => {
+        item.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+        });
+    });
+    
+    // WhatsApp order function
+    function sendWhatsApp(){
+        const nom = document.getElementById("nom").value.trim();
+        const ville = document.getElementById("ville").value.trim();
+        const telephone = document.getElementById("telephone").value.trim();
+        
+        if(!nom || !ville || !telephone){
+            alert("Veuillez remplir tous les champs");
+            return;
+        }
+        
+        const message = 
+            `Salam, je veux commander le PACK 3 PARFUMS.%0A` +
+            `Nom : ${nom}%0A` +
+            `Ville : ${ville}%0A` +
+            `Téléphone : ${telephone}%0A` +
+            `Prix total : 99 DH (Livraison Gratuite).`;
+            
+        window.open(`https://wa.me/message/2HBODVU3KYSFP1?text=${message}`, "_blank");
+    }
+    
+    // Navbar scroll effect
+    window.addEventListener('scroll', function() {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 50) {
+            nav.style.padding = "10px 40px";
+            nav.style.background = "rgba(0,0,0,0.95)";
+        } else {
+            nav.style.padding = "16px 40px";
+            nav.style.background = "rgba(0,0,0,0.9)";
+        }
+    });
+
+    // Image fallback in case of broken links
+    document.querySelectorAll('.card-img').forEach(img => {
+        img.addEventListener('error', function() {
+            this.src = 'data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjI4MCIgdmlld0JveD0iMCAwIDIwMCAyODAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyMDAiIGhlaWdodD0iMjgwIiBmaWxsPSIjMWExYTFhIi8+CjxwYXRoIGQ9Ik0xMDAgMTQwTDEzMCAxNzBIMTcwTDE0MCAxNDBMMTcwIDExMEgxMzBMMTAwIDgwTDcwIDExMEgzMEw2MCAxNDBMMzAgMTcwSDcwTDEwMCAxNDBaIiBmaWxsPSIjYzlhMDM2Ii8+Cjx0ZXh0IHg9IjEwMCIgeT0iMjQwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYzlhMDM2IiBmb250LXNpemU9IjE0IiBmb250LWZhbWlseT0iQXJpYWwiPlBhcmZ1bSBJbWFnZTwvdGV4dD4KPC9zdmc+';
+            this.alt = "Image de parfum non disponible";
+        });
+    });
+</script>
+
+</body>
+</html>
